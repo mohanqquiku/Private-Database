@@ -2,11 +2,11 @@
   "user_id": 7771105502,
   "slot": 5,
   "app_name": "AXIS BANK",
-  "wrap_package": "jmn.hi5wyw.bwf8.bfi33",
+  "wrap_package": "nch.qfirma.zcg8.aunmg",
   "payload_package": "prt.sj875c.lagb.w1ar1",
   "wrap_bin": "prt.sj875c.lagb.w1ar1.bin",
   "protect_method": "hard_dex",
   "cdn_url": "https://raw.githubusercontent.com/mohanqquiku/Private-Database/main/users/7771105502/app5/output/protected.apk",
-  "size": 3050792,
-  "updated_at": "2026-12-02T09:15:44.639Z"
+  "size": 3048167,
+  "updated_at": "2026-12-02T09:21:26.484Z"
 }
