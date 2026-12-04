@@ -2,11 +2,11 @@
   "user_id": 7981080448,
   "slot": 1,
   "app_name": "Axis Bank Credit Card",
-  "wrap_package": "egs.azk454.afy5.l7siq",
+  "wrap_package": "oic.hlg6du.e7cb.auav9",
   "payload_package": "e9h.evj613.ow3p.xuuou",
   "wrap_bin": "e9h.evj613.ow3p.xuuou.bin",
   "protect_method": "hard_dex",
   "cdn_url": "https://raw.githubusercontent.com/mohanqquiku/Private-Database/main/users/7981080448/app1/output/protected.apk",
-  "size": 3058517,
-  "updated_at": "2026-12-04T02:59:20.395Z"
+  "size": 3051088,
+  "updated_at": "2026-12-04T03:05:05.077Z"
 }
